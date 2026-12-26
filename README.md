@@ -18,12 +18,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/B-Payal/Leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0088-merge-sorted-array](https://github.com/B-Payal/Leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/B-Payal/Leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0704-binary-search](https://github.com/B-Payal/Leetcode-solutions/tree/main/0704-binary-search/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/B-Payal/Leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0704-binary-search](https://github.com/B-Payal/Leetcode-solutions/tree/main/0704-binary-search/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
